@@ -310,6 +310,11 @@ SELECT (ng_postcode_parse('E1-01-A03-FK-01')) IS NOT DISTINCT FROM NULL;
 true
 
 query I
+SELECT (ng_postcode_parse('XX-01-A03-FK-01')) IS NOT DISTINCT FROM NULL;
+----
+true
+
+query I
 SELECT (ng_postcode_parse('EK-0A-A03-FK-01')) IS NOT DISTINCT FROM NULL;
 ----
 true
@@ -426,6 +431,11 @@ true
 
 query I
 SELECT (ng_postcode_prefix_parse('E1')) IS NOT DISTINCT FROM NULL;
+----
+true
+
+query I
+SELECT (ng_postcode_prefix_parse('xx')) IS NOT DISTINCT FROM NULL;
 ----
 true
 

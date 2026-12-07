@@ -740,13 +740,13 @@ dependencies = [
 
 [[package]]
 name = "ng-postcode"
-version = "0.5.2"
+version = "0.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "b44f3a6b09a74a8284eef8ee0f6963ab412e1de8339b62c336319597f8fd372f"
+checksum = "da4f4e0da37d1dc067df4b796c51b813e98aeeffdc758b63e6f94bbf4a493aca"
 
 [[package]]
 name = "ng_postcode"
-version = "0.2.0"
+version = "0.3.0"
 dependencies = [
  "duckdb",
  "ng-postcode",

@@ -1,6 +1,6 @@
 [package]
 name = "ng_postcode"
-version = "0.2.0"
+version = "0.3.0"
 edition = "2024"
 description = "DuckDB extension for Nigeria's NIPOST digital postcode (NDAPS)."
 license = "MIT"
@@ -25,4 +25,4 @@ crate-type = ["staticlib"]
 
 [dependencies]
 duckdb = { version = "~1.20000.0", features = ["loadable-extension", "vscalar"] }
-ng-postcode = "0.5.2"
+ng-postcode = "0.6.0"
