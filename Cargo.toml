@@ -25,4 +25,4 @@ crate-type = ["staticlib"]
 
 [dependencies]
 duckdb = { version = "~1.20000.0", features = ["loadable-extension", "vscalar"] }
-ng-postcode = "0.5.2"
+ng-postcode = "0.6.0"
