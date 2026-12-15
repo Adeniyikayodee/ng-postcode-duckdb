@@ -1,0 +1,17 @@
+#
+# Fails when test/sql/vectors.test is not the one scripts/vectors_test.py writes from test/vectors.json
+#
+name: Vectors
+on:
+  pull_request:
+    paths:
+      - .github/workflows/Vectors.yml
+      - scripts/vectors_test.py
+      - test/**
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: python3 scripts/vectors_test.py --check
