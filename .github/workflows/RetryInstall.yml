@@ -1,10 +1,10 @@
 #
-# Reruns a failed Community Install once: macOS arm64 runners are sometimes never acquired. A real failure fails twice
+# Reruns a failed install check or build once: macOS arm64 runners are sometimes never acquired. A real failure fails twice
 #
 name: Retry Install
 on:
   workflow_run:
-    workflows: [Community Install]
+    workflows: [Community Install, Main Extension Distribution Pipeline]
     types: [completed]
 
 jobs:
